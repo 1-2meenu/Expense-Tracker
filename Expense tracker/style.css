@@ -1,0 +1,130 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Main Container */
+.container {
+    background: white;
+    padding: 40px;
+    width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* Title */
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Balance */
+#balance {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Summary Section */
+.summary {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.summary div {
+    width: 45%;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f3f3f3;
+}
+
+.summary h4 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#income {
+    color: green;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#expense {
+    color: red;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Form */
+form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    background: #667eea;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5563c1;
+    transform: scale(1.05);
+}
+
+/* History */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+li {
+    background: #f9f9f9;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+}
+
+.income {
+    border-right: 6px solid green;
+}
+
+.expense {
+    border-right: 6px solid red;
+}
+
+/* Delete Button */
+li button {
+    width: auto;
+    padding: 5px 10px;
+    font-size: 14px;
+    background: red;
+    border-radius: 5px;
+}
+
+li button:hover {
+    background: darkred;
+}
